@@ -1,5 +1,5 @@
-import { sql } from '../config/db'
-import { getEncryptedTokens, getDecryptedTokens } from '../utils/encryptTokens'
+import { sql } from '../config/db.js'
+import { getEncryptedTokens, getDecryptedTokens } from '../utils/encryptTokens.js'
 
 export interface User {
   id: number

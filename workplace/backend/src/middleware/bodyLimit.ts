@@ -1,5 +1,5 @@
 import type { MiddlewareHandler } from 'hono'
-import type { Env } from '../types/hono'
+import type { Env } from '../types/hono.js'
 
 /** body size limit in bytes (1MB default) */
 export const MAX_BODY_SIZE = 1 * 1024 * 1024 // 1MB

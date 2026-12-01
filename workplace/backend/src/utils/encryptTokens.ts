@@ -1,4 +1,4 @@
-import { encrypt, decrypt } from './crypto'
+import { encrypt, decrypt } from './crypto.js'
 
 export function encryptToken(plainText: string | null): string | null {
   if (!plainText) return null

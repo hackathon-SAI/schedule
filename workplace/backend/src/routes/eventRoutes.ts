@@ -1,10 +1,10 @@
 import { Hono } from 'hono'
-import { Env } from '../types/hono'
-import { authCheck } from '../middleware/authMiddleware'
-import { rejectDemoWrite, rejectDemoReadSensitive } from '../middleware/demoGuard'
-import { EventController } from '../controllers/eventController'
-import { createEventSchema, updateEventSchema } from '../validators/eventValidators'
-import { requireJsonContentType } from '../middleware/requestSecurity'
+import { Env } from '../types/hono.js'
+import { authCheck } from '../middleware/authMiddleware.js'
+import { rejectDemoWrite, rejectDemoReadSensitive } from '../middleware/demoGuard.js'
+import { EventController } from '../controllers/eventController.js'
+import { createEventSchema, updateEventSchema } from '../validators/eventValidators.js'
+import { requireJsonContentType } from '../middleware/requestSecurity.js'
 
 const eventRoutes = new Hono<Env>()
 

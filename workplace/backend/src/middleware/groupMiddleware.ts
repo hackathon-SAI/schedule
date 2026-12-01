@@ -1,6 +1,6 @@
 import { MiddlewareHandler } from 'hono'
-import { Env } from '../types/hono'
-import { sql } from '../config/db'
+import { Env } from '../types/hono.js'
+import { sql } from '../config/db.js'
 
 export const checkGroupAccess = (requireAdmin = false): MiddlewareHandler<Env> => {
   return async (c, next) => {

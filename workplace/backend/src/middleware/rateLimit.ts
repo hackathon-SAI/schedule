@@ -1,8 +1,8 @@
 import type { Context } from 'hono'
 import { rateLimiter } from 'hono-rate-limiter'
 import type { Store } from 'hono-rate-limiter'
-import { sql } from '../config/db'
-import type { Env } from '../types/hono'
+import { sql } from '../config/db.js'
+import type { Env } from '../types/hono.js'
 
 function createSqlStore(name: string, windowMs: number): Store<Env> {
   const bucketKey = (key: string) => `${name}:${key}`
