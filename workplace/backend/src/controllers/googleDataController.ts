@@ -1,8 +1,8 @@
 import { OAuth2Client } from 'google-auth-library'
 import { Context } from 'hono'
-import { UserModel } from '../models/userModel'
-import { getDecryptedTokens } from '../utils/encryptTokens'
-import { Env } from '../types/hono'
+import { UserModel } from '../models/userModel.js'
+import { getDecryptedTokens } from '../utils/encryptTokens.js'
+import { Env } from '../types/hono.js'
 
 const GOOGLE_API_TIMEOUT_MS = 15_000 // 15秒
 const MAX_COURSES_PER_REQUEST = 50 // 1回のリクエストで取得するコース数上限
