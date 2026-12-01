@@ -1,5 +1,5 @@
-import { AppContext } from '../types/hono'
-import { sql } from '../config/db'
+import { AppContext } from '../types/hono.js'
+import { sql } from '../config/db.js'
 import { CreateEventInput, UpdateEventInput } from '../validators/eventValidators'
 
 export const EventController = {

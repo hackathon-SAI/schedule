@@ -1,6 +1,6 @@
 import type { MiddlewareHandler } from 'hono'
 
-import { getAllowedOrigins, requireJsonContentType } from './requestSecurity'
+import { getAllowedOrigins, requireJsonContentType } from './requestSecurity.js'
 
 export const requireLoginOriginGuard: MiddlewareHandler = async (c, next) => {
   const origin = c.req.header('Origin')

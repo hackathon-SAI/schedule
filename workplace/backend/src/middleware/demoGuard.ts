@@ -1,5 +1,5 @@
 import type { Context, Next } from 'hono'
-import { Env } from '../types/hono'
+import { Env } from '../types/hono.js'
 
 /**
  * デモモードでは書き込み系 API をすべて拒否

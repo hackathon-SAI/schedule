@@ -1,6 +1,6 @@
 import { Context } from 'hono'
-import { sql } from '../config/db'
-import { Env } from '../types/hono'
+import { sql } from '../config/db.js'
+import { Env } from '../types/hono.js'
 
 function getGroupId(c: Context<Env>): number | null {
   const groupId = Number(c.req.param('id'))

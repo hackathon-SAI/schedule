@@ -1,8 +1,8 @@
 import { Hono } from 'hono'
-import { Env } from '../types/hono'
-import { DemoController } from '../controllers/demoController'
-import { requireJsonContentType } from '../middleware/requestSecurity'
-import { demoSessionRateLimit, inviteCodeRateLimit } from '../middleware/rateLimit'
+import { Env } from '../types/hono.js'
+import { DemoController } from '../controllers/demoController.js'
+import { requireJsonContentType } from '../middleware/requestSecurity.js'
+import { demoSessionRateLimit, inviteCodeRateLimit } from '../middleware/rateLimit.js'
 
 const demoRoutes = new Hono<Env>()
 

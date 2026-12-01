@@ -1,7 +1,7 @@
 import { Hono } from 'hono'
-import { Env } from '../types/hono'
-import { authCheck } from '../middleware/authMiddleware'
-import { apiWriteRateLimit } from '../middleware/rateLimit'
+import { Env } from '../types/hono.js'
+import { authCheck } from '../middleware/authMiddleware.js'
+import { apiWriteRateLimit } from '../middleware/rateLimit.js'
 
 const holidayRoutes = new Hono<Env>()
 const HOLIDAY_CSV_URL = 'https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv'

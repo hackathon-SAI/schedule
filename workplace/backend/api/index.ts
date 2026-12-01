@@ -1,4 +1,4 @@
-import app from '../index'
+import app from '../index.js'
 
 const handleRequest = async (request: Request): Promise<Response> => app.fetch(request)
 

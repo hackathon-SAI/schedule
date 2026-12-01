@@ -1,6 +1,6 @@
-import { sql } from '../config/db'
+import { sql } from '../config/db.js'
 import type { Context } from 'hono'
-import type { Env } from '../types/hono'
+import type { Env } from '../types/hono.js'
 
 export interface AuditLogEntry {
   id: number

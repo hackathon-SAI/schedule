@@ -1,13 +1,13 @@
 import { Hono } from 'hono'
-import type { Env } from '../types/hono'
+import type { Env } from '../types/hono.js'
 import { setCookie } from 'hono/cookie'
-import { AuthController } from '../controllers/authController'
-import { DemoController } from '../controllers/demoController'
-import { authCheck, rejectDemoAccess, rejectDemoSensitiveAccess } from '../middleware/authMiddleware'
-import { rejectDemoWrite, rejectDemoReadSensitive } from '../middleware/demoGuard'
-import { requireJsonContentType } from '../middleware/requestSecurity'
-import { googleAuthRateLimit, loginRateLimit } from '../middleware/rateLimit'
-import { requireLoginOriginGuard } from '../middleware/authSecurity'
+import { AuthController } from '../controllers/authController.js'
+import { DemoController } from '../controllers/demoController.js'
+import { authCheck, rejectDemoAccess, rejectDemoSensitiveAccess } from '../middleware/authMiddleware.js'
+import { rejectDemoWrite, rejectDemoReadSensitive } from '../middleware/demoGuard.js'
+import { requireJsonContentType } from '../middleware/requestSecurity.js'
+import { googleAuthRateLimit, loginRateLimit } from '../middleware/rateLimit.js'
+import { requireLoginOriginGuard } from '../middleware/authSecurity.js'
 
 export const authRoutes = new Hono<Env>()
 

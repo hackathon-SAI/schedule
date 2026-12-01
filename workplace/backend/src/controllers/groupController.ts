@@ -1,10 +1,10 @@
 import { Context } from 'hono'
-import { sql } from '../config/db'
-import { Env } from '../types/hono'
+import { sql } from '../config/db.js'
+import { Env } from '../types/hono.js'
 import { randomBytes } from 'node:crypto'
-import type { CreateEventInput } from '../validators/eventValidators'
-import { createGroupSchema } from '../validators/groupValidators'
-import { AuditLogModel } from '../models/auditLogModel'
+import type { CreateEventInput } from '../validators/eventValidators.js'
+import { createGroupSchema } from '../validators/groupValidators.js'
+import { AuditLogModel } from '../models/auditLogModel.js'
 
 function getUserId(c: Context<Env>) {
   return c.get('jwtPayload').id
